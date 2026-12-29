@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Build Grounded Context](https://www.tensortonic.com/projects/rag-agent/rag-build-context?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Create Searchable Chunk Embeddings](https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Most Relevant Chunks](https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
